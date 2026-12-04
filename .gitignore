@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Données du projet : jamais versées sur GitHub (données personnelles, accès privé)
+data/
